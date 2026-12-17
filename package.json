@@ -1,0 +1,42 @@
+{
+  "name": "arca-facturador",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "CLI para emitir facturas A, B, C y E en ARCA (ex AFIP) via WSFEv1 y WSFEXv1",
+  "bin": {
+    "arca": "./src/index.ts"
+  },
+  "scripts": {
+    "start": "node src/index.ts",
+    "arca": "node src/index.ts",
+    "setup": "node src/index.ts setup",
+    "emisor": "node src/index.ts emisor",
+    "estado": "node src/index.ts estado",
+    "emitir": "node src/index.ts emitir",
+    "clientes": "node src/index.ts cliente list",
+    "cliente:add": "node src/index.ts cliente add",
+    "comprobantes": "node src/index.ts comprobantes list",
+    "params": "node src/index.ts params",
+    "cotizacion": "node src/index.ts cotizacion",
+    "test": "node --test test/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "check": "npm run typecheck && npm test"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "dependencies": {
+    "@inquirer/prompts": "^7.2.1",
+    "commander": "^13.1.0",
+    "fast-xml-parser": "^4.5.1",
+    "pdfkit": "^0.20.2",
+    "qrcode": "^1.5.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "@types/pdfkit": "^0.17.6",
+    "@types/qrcode": "^1.5.6",
+    "typescript": "^5.7.3"
+  }
+}

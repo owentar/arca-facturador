@@ -1,0 +1,8 @@
+node_modules/
+*.log
+# Nunca versionar material criptográfico ni datos fiscales
+*.key
+*.pem
+*.crt
+*.csr
+datos/
